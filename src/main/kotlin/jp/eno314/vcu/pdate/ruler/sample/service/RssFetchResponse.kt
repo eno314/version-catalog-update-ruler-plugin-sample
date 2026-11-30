@@ -34,6 +34,6 @@ data class RssItem(
     val author: String?,
     @field:Schema(description = "URL of the thumbnail image", example = "https://example.com/thumb.jpg")
     val thumbnailUrl: String?,
-    @field:Schema(description = "Categories associated with the item", example = "[\"Technology\", \"Programming\"]")
+    @field:Schema(description = "Categories associated with the item", example = """["Technology", "Programming"]""")
     val categories: List<String>,
 )
